@@ -1,0 +1,5 @@
+{
+  "name": "Pesquisa de Satisfação do Cartório",
+  "description": "Uma aplicação web para mensurar o nível de satisfação dos clientes com o atendimento do Cartório de Registro Civil de Pessoas Naturais. As respostas são anônimas.",
+  "requestFramePermissions": []
+}
